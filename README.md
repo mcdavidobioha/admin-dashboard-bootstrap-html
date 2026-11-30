@@ -1,3 +1,5 @@
+# Bootstrap Admin Dashboard
+
 <p align="center">
   <img src="docs/banner.png" alt="Portal Admin Dashboard — Bootstrap 5 admin template study" width="100%">
 </p>
