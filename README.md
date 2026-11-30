@@ -1,52 +1,89 @@
-<a href="https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/" target="_blank"><img src="https://themes.3rdwavemedia.com/wp-content/uploads/2020/09/Portal-Bootstrap-Admin-Dashboard-Template-For-Developers.jpg" alt="Portal-Bootstrap-Admin-Dashboard-Template-For-Developers" /></a>
+<p align="center">
+  <img src="docs/banner.png" alt="Portal Admin Dashboard — Bootstrap 5 admin template study" width="100%">
+</p>
 
-## Theme Details & Demo
+<h3 align="center">A working copy of the Portal admin template: nine static pages, Chart.js charts, tabbed tables and auth screens.</h3>
 
-**Demo:** https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/
+<p align="center">
+  <img alt="Bootstrap 5" src="https://img.shields.io/badge/Bootstrap-5.0%20alpha-7952B3?logo=bootstrap&logoColor=white">
+  <img alt="Chart.js" src="https://img.shields.io/badge/Chart.js-2.9-FF6384?logo=chartdotjs&logoColor=white">
+  <img alt="Font Awesome" src="https://img.shields.io/badge/Font%20Awesome-5.14-528DD7?logo=fontawesome&logoColor=white">
+  <img alt="Static" src="https://img.shields.io/badge/backend-none-64748b">
+</p>
 
-Portal is a **free Bootstrap admin dashboard template** made for software developers.
+> **Credit:** this UI is **Portal – Free Bootstrap Admin Dashboard Template** by [Xiaoying Riley](https://themes.3rdwavemedia.com/) / 3rd Wave Media. It is not my design. The free license requires keeping the footer attribution; a commercial license is needed to remove it. See [Template license](#template-license).
 
-## PLEASE NOTE:
-**This template is built on [Bootstrap 5 (alpha2)](https://v5.getbootstrap.com/) and Vanilla JS (no jQuery dependency).**
+## What it is
 
-## Author & License
+A local copy of the Portal template used to study and extend a production-shaped admin layout. It is **static HTML** — there is no backend, no API and no build step. Forms do not submit, tables hold placeholder data, and every chart is fed random numbers.
 
-This Bootstrap template is made by UX/UI designer [Xiaoying Riley](https://twitter.com/3rdwave_themes) for developers and is 100% FREE as long as you **keep the footer attribution link**. You do not have the rights to resell, sublicense or redistribute (even for free) the template on its own or as a separate attachment from any of your work.
+Useful as a reference for layout, spacing, sidebar behaviour and component styling — not as an application.
 
+## Pages
 
-If you'd like to **use the template without the attribution link**, you can [buy the **commercial license** via the theme website](https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/)
+| File | Screen | What's on it |
+| --- | --- | --- |
+| `index.html` | Overview | Welcome banner, 4 stat cards, line + bar charts, progress list, invoices, app shortcuts |
+| `orders.html` | Orders | Tabbed table (All / Paid / Pending / Cancelled), search, date filter, CSV button, pagination |
+| `charts.html` | Charts | Line, bar, pie and doughnut demos |
+| `notifications.html` | Notifications | Card feed with avatars, category badges, filter |
+| `docs.html` | My Docs | 12 file cards with type, size and upload date |
+| `settings.html` | Settings | Business details, plan card, data & privacy toggles, notification switches |
+| `account.html` | My Account | Profile, preferences, security, payment methods |
+| `help.html` | Help Center | FAQ accordions, support cards |
+| `login.html` / `signup.html` / `reset-password.html` | Auth | Email/password forms with validation styling |
+| `404.html` | Not found | Error page |
 
+## Stack
 
-#### Follow Xiaoying
+| Layer | Choice |
+| --- | --- |
+| CSS | Bootstrap 5.0.0-alpha2 + custom `assets/css/portal.css` (compiled from `assets/scss/`) |
+| Charts | Chart.js 2.9.3 |
+| Icons | Font Awesome 5.14 (plus inline SVG icons) |
+| JS | Vanilla, no jQuery |
+| Build | None — everything is pre-compiled and committed |
 
-[Twitter](https://twitter.com/3rdwave_themes)
+## Run it
 
-[Facebook](https://www.facebook.com/3rdwavethemes/)
+Open `index.html` directly, or serve the folder:
 
-[Dribbble](https://dribbble.com/Xiaoying)
+```bash
+python3 -m http.server 8000
+```
 
-[Medium](https://medium.com/@3rdwave_themes)
+Then visit <http://localhost:8000>. All asset paths are relative.
 
-[Linkedin](https://uk.linkedin.com/in/xiaoying)
+## What's inside
 
+- Responsive sidebar with collapsible navigation and a mobile drawer
+- Stat cards, progress bars, invoice and notification widgets
+- Chart.js line/bar/pie/doughnut examples with random data generators
+- Tabbed, searchable, paginated data tables
+- Auth screens with background imagery and validation states
+- SCSS sources under `assets/scss/` if you want to restyle via Sass
 
-## Latest Version
-**v1.1** - 09 Oct 2020
+## Not included
 
-[Changelog](https://themes.3rdwavemedia.com/bootstrap-templates/admin-dashboard/portal-free-bootstrap-admin-dashboard-template-for-developers/?target=changelog)
+- Any backend, API client or persistence — `fetch`/`XMLHttpRequest` appear nowhere
+- Real authentication; the login form has no `action`/`method`
+- Dark mode
+- A build pipeline (`package.json` is absent); edit the SCSS by hand or add your own compiler
 
+## Template license
 
-## Features
+From `assets/css/portal.css` and the template README:
 
--  Fully Responsive
--  HTML5 + CSS3
--  **Built on Bootstrap 5 (no jQuery)**
--  **SCSS** source files included
--  1500+ FontAwesome icons
--  1000+ Bootstrap icons
+```text
+Portal - Bootstrap 5 Admin Dashboard Template for Developers
+Version: 1.1
+Author: Xiaoying Riley
+Copyright: 3rd Wave Media Ltd.
+http://themes.3rdwavemedia.com/
+```
 
+The template is free to use **while the footer attribution link stays in place**. Removing it, reselling it or redistributing it as your own requires a commercial license from 3rd Wave Media. Keep the attribution if you build on this.
 
-## Credits
-- [Bootstrap 5](https://v5.getbootstrap.com/)
-- [FontAwesome](https://fortawesome.github.io/Font-Awesome/)
-- [Chart.js](https://www.chartjs.org/)
+## Repository note
+
+The repository name is spelled `admin-dashhboard`. If you clone it, the folder will carry that spelling.
