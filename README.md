@@ -2,7 +2,7 @@
   <img src="docs/banner.png" alt="Portal Admin Dashboard — Bootstrap 5 admin template study" width="100%">
 </p>
 
-<h3 align="center">A working copy of the Portal admin template: nine static pages, Chart.js charts, tabbed tables and auth screens.</h3>
+<h3 align="center">A working copy of the Portal admin template with Chart.js charts, tabbed tables, and sign-in screens.</h3>
 
 <p align="center">
   <img alt="Bootstrap 5" src="https://img.shields.io/badge/Bootstrap-5.0%20alpha-7952B3?logo=bootstrap&logoColor=white">
@@ -18,6 +18,14 @@
 A local copy of the Portal template used to study and extend a production-shaped admin layout. It is **static HTML** — there is no backend, no API and no build step. Forms do not submit, tables hold placeholder data, and every chart is fed random numbers.
 
 Useful as a reference for layout, spacing, sidebar behaviour and component styling — not as an application.
+
+## Screenshots
+
+Captured from the local Portal template by Xiaoying Riley. All dashboard figures are sample data.
+
+![Portal overview with navigation, summary cards, and line and bar charts](docs/screenshots/overview.webp)
+
+[See the Charts page screenshot](docs/screenshots/charts.webp).
 
 ## Pages
 
